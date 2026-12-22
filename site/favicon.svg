@@ -1,5 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0b0d10"/>
-  <rect x="9" y="9" width="46" height="46" rx="10" fill="none" stroke="#ff9e64" stroke-width="3"/>
-  <path d="M43 24a13 13 0 1 0 0 16" fill="none" stroke="#63d2c8" stroke-width="5" stroke-linecap="round"/>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="36%" r="75%">
+      <stop offset="0" stop-color="#16212a"/>
+      <stop offset="1" stop-color="#080b0e"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="none" stroke="#2b3846" stroke-width="2"/>
+  <svg x="13" y="5" width="38" height="54" viewBox="116 2 32 44">
+    <path d="M120 6H126V30H138V6H144V42H138V36H120V6Z" fill="#e6eef5" fill-rule="evenodd"/>
+    <g fill="#63d2c8">
+      <rect x="128.6" y="11.4" width="2.4" height="3.4" rx="1.1"/>
+      <rect x="133.3" y="11.4" width="2.4" height="3.4" rx="1.1"/>
+    </g>
+  </svg>
 </svg>

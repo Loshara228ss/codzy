@@ -1,11 +1,14 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Codzy — III desk build</title>
-<meta name="description" content="Codzy: патченый CLI/TUI и desktop GUI с глобальными III-промптами, prompt packs и ручным WARP-баром.">
-<meta name="theme-color" content="#0b0d10">
+<meta name="description" content="Codzy: patched CLI/TUI and desktop GUI with global III prompts, 17 prompt packs, a manual WARP bar and a lodger living in the letter Y.">
+<meta name="theme-color" content="#07090c">
+<meta property="og:title" content="Codzy — III desk build">
+<meta property="og:description" content="The III prompt in every project: TUI/CLI, desktop GUI, global agents, prompt packs and a manual WARP bar.">
+<meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -13,149 +16,287 @@
 <div class="noise" aria-hidden="true"></div>
 <div class="glow glow-a" aria-hidden="true"></div>
 <div class="glow glow-b" aria-hidden="true"></div>
+<div class="glow glow-c" aria-hidden="true"></div>
 
-<header class="nav">
-  <a class="brand" href="#top" aria-label="Codzy">
-    <span class="brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 32 32"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21.5 11.5a7 7 0 1 0 0 9" fill="none" stroke="#63d2c8" stroke-width="3" stroke-linecap="round"/></svg>
-    </span>
-    <span class="brand-word">CODZY</span>
-    <span class="brand-tag">III desk</span>
-  </a>
-  <nav class="nav-links" aria-label="Разделы">
-    <a href="#install">Установка</a>
-    <a href="#features">Что внутри</a>
-    <a href="#prompts">Промпты</a>
-    <a href="#hash">SHA-256</a>
-  </nav>
+<header class="nav-wrap">
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="Codzy">
+      <span class="brand-badge" aria-hidden="true">
+        <svg viewBox="116 2 32 44">
+          <path d="M120 6H126V30H138V6H144V42H138V36H120V6Z" fill="currentColor"/>
+          <rect x="128.6" y="11.4" width="2.4" height="3.4" rx="1.1" fill="#63d2c8"/>
+          <rect x="133.3" y="11.4" width="2.4" height="3.4" rx="1.1" fill="#63d2c8"/>
+        </svg>
+      </span>
+      <span class="brand-word">CODZY</span>
+      <span class="brand-tag">III desk</span>
+    </a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#install" data-i18n="nav.install">Install</a>
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#egg" data-i18n="nav.lodger">Lodger</a>
+      <a href="#prompts" data-i18n="nav.prompts">Prompts</a>
+      <a href="#hash" data-i18n="nav.hash">SHA-256</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en" class="is-active" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+    </div>
+    <a class="nav-gh" href="https://github.com/Loshara228ss/codzy" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.1-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.79.42-1.32.77-1.62-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+    </a>
+  </div>
 </header>
 
 <main id="top">
   <section class="hero">
-    <div class="eyebrow"><span class="dot"></span> III desk build · v2.5.1 · Linux x86_64</div>
-    <h1>Промпт <span>III</span> —<br>в каждом проекте.</h1>
-    <p class="lead">Патченый Codzy: TUI/CLI, desktop GUI, глобальные III-промпты и агенты, prompt packs, ручной WARP-бар. Один файл — и рабочее место готово.</p>
+    <div class="eyebrow"><span class="pulse"></span> III desk build · v2.5.1 · Linux x86_64</div>
+
+    <div class="wordmark-wrap">
+      <div class="wordmark-halo" aria-hidden="true"></div>
+      <svg class="wordmark peek" id="wordmark" viewBox="0 0 144 42" role="img" aria-label="CODZY" data-eye-range="1.05">
+        <g class="wm-letters" fill="currentColor" fill-rule="evenodd">
+          <path d="M24 12H6V30H24V36H0V6H24V12Z"/>
+          <path d="M48 12H36V30H48V12ZM54 36H30V6H54V36Z"/>
+          <path d="M78 12H66V30H78V12ZM84 36H60V6H78V0H84V36Z"/>
+          <path d="M90 6H114V18H108V24H102V30H114V36H90V24H96V18H102V12H90Z"/>
+          <path d="M120 6H126V30H138V6H144V42H138V36H120V6Z"/>
+        </g>
+        <g class="peek-eyes" fill="#63d2c8" aria-hidden="true">
+          <rect class="eye" x="128.6" y="11.4" width="2.4" height="3.4" rx="1.1"/>
+          <rect class="eye" x="133.3" y="11.4" width="2.4" height="3.4" rx="1.1"/>
+        </g>
+      </svg>
+      <span class="wordmark-hint" data-i18n="hero.hint">lodger in Y · move your cursor</span>
+    </div>
+
+    <h1 data-i18n="hero.title">The <span class="acc">III</span> prompt —<br>in every project.</h1>
+    <p class="lead" data-i18n="hero.lead">Patched Codzy: TUI/CLI, desktop GUI, global III prompts and agents, 17 prompt packs, manual WARP bar. One file — and the desk is ready.</p>
+
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://github.com/Loshara228ss/codzy/releases/latest/download/codzy-installer.run" download>
-        <span class="btn-ico">↓</span>
-        <span><b>Скачать Codzy</b><small>165 МБ · .run</small></span>
+      <a class="btn btn-primary" href="https://files.catbox.moe/19appd.run" download="codzy-installer.run">
+        <span class="btn-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+        </span>
+        <span><b data-i18n="cta.download">Download Codzy</b><small data-i18n="cta.download.small">165 MB · .run · Linux x86_64</small></span>
       </a>
       <a class="btn" href="codzy-iii-prompts.tar.gz" download>
-        <span class="btn-ico">↓</span>
-        <span><b>III-промпты</b><small>38 КБ · tar.gz</small></span>
+        <span class="btn-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg>
+        </span>
+        <span><b data-i18n="cta.prompts">III prompts</b><small data-i18n="cta.prompts.small">38 KB · tar.gz</small></span>
+      </a>
+      <a class="btn btn-ghost" href="https://github.com/Loshara228ss/codzy" target="_blank" rel="noopener">
+        <span class="btn-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.1-.75.08-.73.08-.73 1.21.09 1.85 1.24 1.85 1.24 1.08 1.85 2.83 1.32 3.52 1.01.11-.79.42-1.32.77-1.62-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.49 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.83.58A12 12 0 0 0 12 .5Z"/></svg>
+        </span>
+        <span><b>GitHub</b><small>Loshara228ss/codzy</small></span>
       </a>
     </div>
+
     <div class="meta-line">
-      <span><code>sha256</code> в разделе ниже</span>
+      <span data-i18n="hero.meta.hash"><code>sha256</code> below</span>
       <span class="sep">·</span>
       <span>CachyOS / Arch x86_64</span>
       <span class="sep">·</span>
-      <span><a href="https://files.catbox.moe/19appd.run">зеркало installer</a></span>
+      <span>v2.5.1</span>
     </div>
   </section>
 
-  <section class="stats" aria-label="Кратко">
-    <div class="stat"><b>17</b><span>prompt packs</span></div>
-    <div class="stat"><b>6</b><span>глобальных агентов</span></div>
-    <div class="stat"><b>2</b><span>интерфейса: TUI + GUI</span></div>
-    <div class="stat"><b>1</b><span>файл установки</span></div>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>III DESK</span><i>◆</i><span data-i18n="ticker.global">GLOBAL PROMPTS</span><i>◆</i><span data-i18n="ticker.packs">17 PACKS</span><i>◆</i><span data-i18n="ticker.agents">6 AGENTS</span><i>◆</i><span>TUI + GUI</span><i>◆</i><span data-i18n="ticker.warp">MANUAL WARP</span><i>◆</i><span data-i18n="ticker.deepseek">DEEPSEEK READY</span><i>◆</i><span data-i18n="ticker.lodger">LODGER IN Y</span><i>◆</i><span>LINUX x86_64</span><i>◆</i>
+      </div>
+      <div class="ticker-group">
+        <span>III DESK</span><i>◆</i><span data-i18n="ticker.global">GLOBAL PROMPTS</span><i>◆</i><span data-i18n="ticker.packs">17 PACKS</span><i>◆</i><span data-i18n="ticker.agents">6 AGENTS</span><i>◆</i><span>TUI + GUI</span><i>◆</i><span data-i18n="ticker.warp">MANUAL WARP</span><i>◆</i><span data-i18n="ticker.deepseek">DEEPSEEK READY</span><i>◆</i><span data-i18n="ticker.lodger">LODGER IN Y</span><i>◆</i><span>LINUX x86_64</span><i>◆</i>
+      </div>
+    </div>
+  </div>
+
+  <section class="stats" aria-label="Summary">
+    <div class="stat"><b>17</b><span data-i18n="stats.packs">prompt packs</span></div>
+    <div class="stat"><b>6</b><span data-i18n="stats.agents">global agents</span></div>
+    <div class="stat"><b>2</b><span data-i18n="stats.interfaces">interfaces: TUI + GUI</span></div>
+    <div class="stat"><b>1</b><span data-i18n="stats.install">installer file</span></div>
   </section>
 
-  <section id="install" class="section">
-    <div class="section-head">
-      <div class="kicker">01 · install</div>
-      <h2>Установка</h2>
-      <p>Self-extracting <code>.run</code>. Ставит бинарники в <code>~/.local/bin</code>, скрипты в <code>~/.local/share/opencode</code>, промпты — в <code>~/.config/opencode</code>.</p>
+  <section id="install" class="section split">
+    <div class="split-side">
+      <div class="section-head">
+        <div class="kicker">01 · install</div>
+        <h2 data-i18n="install.title">Install</h2>
+        <p data-i18n="install.lead">Self-extracting <code>.run</code>. Installs binaries into <code>~/.local/bin</code>, scripts into <code>~/.local/share/opencode</code>, prompts into <code>~/.config/opencode</code>.</p>
+      </div>
+      <div class="note-stack">
+        <div class="note"><b>--no-warp</b><span data-i18n="install.note.warp">do not install Cloudflare WARP (can be turned on later from the bar).</span></div>
+        <div class="note"><b>--no-remove-official</b><span data-i18n="install.note.official">leave the official <code>opencode-desktop-bin</code> untouched.</span></div>
+      </div>
     </div>
-    <div class="terminal">
-      <div class="term-bar"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span><span class="term-title">codzy — install</span><button class="copy" data-copy="install-cmd" aria-label="Скопировать">copy</button></div>
-      <pre id="install-cmd"><span class="prompt">$</span> chmod +x codzy-installer.run
+    <div class="split-main">
+      <div class="terminal">
+        <div class="term-bar">
+          <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
+          <span class="term-title">codzy — install</span>
+          <button class="copy" data-copy="#install-cmd" aria-label="Copy commands">copy</button>
+        </div>
+        <pre id="install-cmd"><span class="prompt">$</span> chmod +x codzy-installer.run
 <span class="prompt">$</span> ./codzy-installer.run --no-warp --no-remove-official</pre>
-    </div>
-    <div class="note-grid">
-      <div class="note"><b>--no-warp</b><span>не ставить Cloudflare WARP (потом можно из бара).</span></div>
-      <div class="note"><b>--no-remove-official</b><span>не трогать официальный <code>opencode-desktop-bin</code>.</span></div>
+      </div>
+      <div class="term-foot" data-i18n="install.foot">self-extracting · Linux x86_64 · 165 MB</div>
     </div>
   </section>
 
   <section id="features" class="section">
-    <div class="section-head">
+    <div class="section-head wide">
       <div class="kicker">02 · build</div>
-      <h2>Что внутри</h2>
+      <h2 data-i18n="features.title">What's inside</h2>
+      <p data-i18n="features.lead">One installer, two interfaces and a global III prompt that works in any folder.</p>
     </div>
     <div class="cards">
       <article class="card">
-        <div class="card-ico">▚</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 2.6 2.2L7 13.4M12.5 13.5H17"/></svg></div>
         <h3>TUI / CLI</h3>
-        <p><code>codzy</code> — интерфейс с баром (<code>alt+r</code>), вкладкой промптов (<code>alt+p</code>, <code>/prompts</code>) и ручной ротацией WARP.</p>
+        <p data-i18n="feat.tui"><code>codzy</code> — interface with a bar (<code>alt+r</code>), a prompt packs tab (<code>alt+p</code>, <code>/prompts</code>) and manual WARP rotation.</p>
       </article>
       <article class="card">
-        <div class="card-ico">◫</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg></div>
         <h3>Desktop GUI</h3>
-        <p><code>codzy-desktop</code> с баром над полем ввода, окном Prompt packs и пунктом меню «Codzy».</p>
+        <p data-i18n="feat.gui"><code>codzy-desktop</code> with a bar above the composer, a Prompt packs window and a Codzy menu item.</p>
       </article>
       <article class="card">
-        <div class="card-ico">✳</div>
+        <div class="card-ico"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/></svg></div>
         <h3>Prompt packs</h3>
-        <p>17 паков III Desk: <code>system</code>, <code>agents</code>, <code>rule-*</code>. Включённые пишутся в глобальный <code>AGENTS.md</code>.</p>
+        <p data-i18n="feat.packs">17 III Desk packs: <code>system</code>, <code>agents</code>, <code>rule-*</code>. Enabled ones are written to the global <code>AGENTS.md</code>.</p>
       </article>
       <article class="card">
-        <div class="card-ico">⌁</div>
-        <h3>Глобальные агенты</h3>
-        <p><code>build</code>, <code>plan</code>, <code>general</code>, <code>explore</code>, <code>iii</code>, <code>iii-heavy</code> получают <code>system.md</code> в любом проекте — даже без <code>.opencode/</code>.</p>
+        <div class="card-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M5 20c0-3.5 3-6 7-6s7 2.5 7 6"/></svg></div>
+        <h3 data-i18n="feat.agents.t">Global agents</h3>
+        <p data-i18n="feat.agents"><code>build</code>, <code>plan</code>, <code>general</code>, <code>explore</code>, <code>iii</code>, <code>iii-heavy</code> receive <code>system.md</code> in any project — even without <code>.opencode/</code>.</p>
+      </article>
+      <article class="card card-eye">
+        <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="5" height="8" rx="2.5"/><rect x="15" y="7" width="5" height="8" rx="2.5"/></svg></div>
+        <h3 data-i18n="feat.lodger.t">Lodger in Y</h3>
+        <p data-i18n="feat.lodger">Tiny eyes in the last letter of the wordmark. They follow the cursor and, in the desktop app, hide a whole pin-board and Brick Breaker behind them. <a href="#egg">show ↓</a></p>
       </article>
       <article class="card">
-        <div class="card-ico">◈</div>
-        <h3>WARP-бар</h3>
-        <p>Ручной on/off и <b>Rotate now</b>. Авторотация выключена по умолчанию.</p>
-      </article>
-      <article class="card">
-        <div class="card-ico">↻</div>
-        <h3>Обновления</h3>
-        <p>Скрипт тянет изменённые файлы по <code>manifest.tsv</code>; достаточно указать URL в <code>update-url</code>.</p>
+        <div class="card-ico"><svg viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="4"/><circle cx="16" cy="12" r="2.5"/></svg></div>
+        <h3 data-i18n="feat.warp.t">WARP bar</h3>
+        <p data-i18n="feat.warp">Manual on/off and <b>Rotate now</b>. Autorotation is off by default; updates pull only changed files via <code>manifest.tsv</code>.</p>
       </article>
     </div>
   </section>
 
-  <section id="prompts" class="section">
-    <div class="section-head">
-      <div class="kicker">03 · prompts only</div>
-      <h2>Если Codzy уже стоит</h2>
-      <p>Отдельный архив на 38 КБ: паки, <code>prompt-packs.sh</code> и установщик, который пересобирает глобальные <code>AGENTS.md</code> и agent-файлы.</p>
+  <section id="egg" class="section">
+    <div class="egg-band">
+      <div class="egg-art">
+        <div class="egg-stage">
+          <span class="egg-label" data-i18n="egg.label">// lodger</span>
+          <svg class="egg-y peek" viewBox="116 2 32 44" role="img" aria-label="Letter Y with eyes" data-eye-range="1.4">
+            <path d="M120 6H126V30H138V6H144V42H138V36H120V6Z" fill="currentColor" fill-rule="evenodd"/>
+            <g class="peek-eyes" fill="#63d2c8" aria-hidden="true">
+              <rect class="eye" x="128.6" y="11.4" width="2.4" height="3.4" rx="1.1"/>
+              <rect class="eye" x="133.3" y="11.4" width="2.4" height="3.4" rx="1.1"/>
+            </g>
+          </svg>
+          <span class="egg-hint" data-i18n="egg.hint">hover · click</span>
+        </div>
+      </div>
+      <div class="egg-copy">
+        <div class="kicker">03 · easter egg</div>
+        <h2 data-i18n="egg.title">The lodger lives<br>in the letter <span class="acc2">Y</span></h2>
+        <p data-i18n="egg.body">The eyes peek out when the cursor is near and follow it around. In a desktop new session you can pull the Y — the letters scatter into an 800-pin 3D board, and the lodger can be dropped on the composer to play Brick Breaker.</p>
+        <p class="egg-note" data-i18n="egg.note">He is on the site too — hover over the Y or click it.</p>
+        <div class="chips">
+          <span data-i18n="egg.chip1">follows the cursor</span>
+          <span>blink</span>
+          <span data-i18n="egg.chip3">800 pins</span>
+          <span>Brick Breaker</span>
+          <span data-i18n="egg.chip5">desktop GUI only</span>
+        </div>
+      </div>
     </div>
-    <div class="terminal small">
-      <div class="term-bar"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span><span class="term-title">iii-prompts — install</span><button class="copy" data-copy="prompt-cmd" aria-label="Скопировать">copy</button></div>
-      <pre id="prompt-cmd"><span class="prompt">$</span> tar -xzf codzy-iii-prompts.tar.gz
+  </section>
+
+  <section id="prompts" class="section split">
+    <div class="split-side">
+      <div class="section-head">
+        <div class="kicker">04 · prompts only</div>
+        <h2 data-i18n="prompts.title">If Codzy is already installed</h2>
+        <p data-i18n="prompts.lead">A separate 38 KB archive: packs, <code>prompt-packs.sh</code> and an installer that rebuilds the global <code>AGENTS.md</code> and agent files.</p>
+      </div>
+      <ul class="ticks">
+        <li data-i18n="prompts.tick1"><code>prompt-packs/</code> — 17 packs: system, agents, rule-*</li>
+        <li data-i18n="prompts.tick2"><code>prompt-packs.sh</code> — syncs <code>AGENTS.md</code> and agent files</li>
+        <li data-i18n="prompts.tick3"><code>install-iii.sh</code> — one-command install</li>
+      </ul>
+    </div>
+    <div class="split-main">
+      <div class="terminal small">
+        <div class="term-bar">
+          <span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span>
+          <span class="term-title">iii-prompts — install</span>
+          <button class="copy" data-copy="#prompt-cmd" aria-label="Copy commands">copy</button>
+        </div>
+        <pre id="prompt-cmd"><span class="prompt">$</span> tar -xzf codzy-iii-prompts.tar.gz
 <span class="prompt">$</span> cd iii-prompts
 <span class="prompt">$</span> bash install-iii.sh</pre>
+      </div>
     </div>
   </section>
 
   <section id="hash" class="section">
-    <div class="section-head">
-      <div class="kicker">04 · verify</div>
+    <div class="section-head wide">
+      <div class="kicker">05 · verify</div>
       <h2>SHA-256</h2>
+      <p data-i18n="hash.lead">Check before running: <code>sha256sum codzy-installer.run</code>.</p>
     </div>
-    <div class="hash-card">
-      <div class="hash-row">
-        <span class="hash-name">codzy-installer.run</span>
-        <code>44390a75c5f55d446858be568439fe2d17cd570e5eca0a014e64d55053d26afe</code>
-        <button class="copy mini" data-copy="h1">copy</button>
+    <div class="hash-grid">
+      <div class="hash-card">
+        <div class="hash-head">
+          <span class="hash-file"><span class="hash-dot"></span>codzy-installer.run</span>
+          <span class="hash-meta" data-i18n="hash.meta.installer">165 MB · .run</span>
+          <button class="copy mini" data-copy="#h-installer" aria-label="Copy installer hash">copy</button>
+        </div>
+        <code class="hash-value" id="h-installer">44390a75c5f55d446858be568439fe2d17cd570e5eca0a014e64d55053d26afe</code>
       </div>
-      <div class="hash-row">
-        <span class="hash-name">codzy-iii-prompts.tar.gz</span>
-        <code>7278a548acc4009053ecab2520730f3623ff5ea805f4432e0a366e10e83f27db</code>
-        <button class="copy mini" data-copy="h2">copy</button>
+      <div class="hash-card">
+        <div class="hash-head">
+          <span class="hash-file"><span class="hash-dot teal"></span>codzy-iii-prompts.tar.gz</span>
+          <span class="hash-meta" data-i18n="hash.meta.prompts">38 KB · tar.gz</span>
+          <button class="copy mini" data-copy="#h-prompts" aria-label="Copy prompts hash">copy</button>
+        </div>
+        <code class="hash-value" id="h-prompts">7278a548acc4009053ecab2520730f3623ff5ea805f4432e0a366e10e83f27db</code>
       </div>
-      <div id="h1" hidden>44390a75c5f55d446858be568439fe2d17cd570e5eca0a014e64d55053d26afe</div>
-      <div id="h2" hidden>7278a548acc4009053ecab2520730f3623ff5ea805f4432e0a366e10e83f27db</div>
     </div>
   </section>
 </main>
 
 <footer class="footer">
-  <div class="footer-brand"><span class="brand-mark small">◆</span> CODZY</div>
-  <div class="footer-meta">III · 23:59 · hosted on Render</div>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="brand-badge small" aria-hidden="true">
+        <svg viewBox="116 2 32 44">
+          <path d="M120 6H126V30H138V6H144V42H138V36H120V6Z" fill="currentColor"/>
+          <rect x="128.6" y="11.4" width="2.4" height="3.4" rx="1.1" fill="#63d2c8"/>
+          <rect x="133.3" y="11.4" width="2.4" height="3.4" rx="1.1" fill="#63d2c8"/>
+        </svg>
+      </span>
+      <span class="footer-word">CODZY</span>
+      <span class="brand-tag">III desk</span>
+    </div>
+    <div class="footer-links">
+      <a href="#top" data-i18n="footer.top">back to top ↑</a>
+      <a href="https://github.com/Loshara228ss/codzy" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+  <div class="footer-meta">
+    <span>III · 23:59</span>
+    <span class="sep">·</span>
+    <span>CachyOS / Arch x86_64</span>
+    <span class="sep">·</span>
+    <span>hosted on Render</span>
+  </div>
 </footer>
 
 <script src="app.js"></script>
