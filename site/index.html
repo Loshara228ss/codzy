@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codzy — III desk build</title>
+<meta name="description" content="Codzy: патченый CLI/TUI и desktop GUI с глобальными III-промптами, prompt packs и ручным WARP-баром.">
+<meta name="theme-color" content="#0b0d10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise" aria-hidden="true"></div>
+<div class="glow glow-a" aria-hidden="true"></div>
+<div class="glow glow-b" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Codzy">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32"><rect x="1.5" y="1.5" width="29" height="29" rx="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M21.5 11.5a7 7 0 1 0 0 9" fill="none" stroke="#63d2c8" stroke-width="3" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand-word">CODZY</span>
+    <span class="brand-tag">III desk</span>
+  </a>
+  <nav class="nav-links" aria-label="Разделы">
+    <a href="#install">Установка</a>
+    <a href="#features">Что внутри</a>
+    <a href="#prompts">Промпты</a>
+    <a href="#hash">SHA-256</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="eyebrow"><span class="dot"></span> III desk build · v2.5.1 · Linux x86_64</div>
+    <h1>Промпт <span>III</span> —<br>в каждом проекте.</h1>
+    <p class="lead">Патченый Codzy: TUI/CLI, desktop GUI, глобальные III-промпты и агенты, prompt packs, ручной WARP-бар. Один файл — и рабочее место готово.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/Loshara228ss/codzy/releases/latest/download/codzy-installer.run" download>
+        <span class="btn-ico">↓</span>
+        <span><b>Скачать Codzy</b><small>165 МБ · .run</small></span>
+      </a>
+      <a class="btn" href="codzy-iii-prompts.tar.gz" download>
+        <span class="btn-ico">↓</span>
+        <span><b>III-промпты</b><small>38 КБ · tar.gz</small></span>
+      </a>
+    </div>
+    <div class="meta-line">
+      <span><code>sha256</code> в разделе ниже</span>
+      <span class="sep">·</span>
+      <span>CachyOS / Arch x86_64</span>
+      <span class="sep">·</span>
+      <span><a href="https://files.catbox.moe/19appd.run">зеркало installer</a></span>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Кратко">
+    <div class="stat"><b>17</b><span>prompt packs</span></div>
+    <div class="stat"><b>6</b><span>глобальных агентов</span></div>
+    <div class="stat"><b>2</b><span>интерфейса: TUI + GUI</span></div>
+    <div class="stat"><b>1</b><span>файл установки</span></div>
+  </section>
+
+  <section id="install" class="section">
+    <div class="section-head">
+      <div class="kicker">01 · install</div>
+      <h2>Установка</h2>
+      <p>Self-extracting <code>.run</code>. Ставит бинарники в <code>~/.local/bin</code>, скрипты в <code>~/.local/share/opencode</code>, промпты — в <code>~/.config/opencode</code>.</p>
+    </div>
+    <div class="terminal">
+      <div class="term-bar"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span><span class="term-title">codzy — install</span><button class="copy" data-copy="install-cmd" aria-label="Скопировать">copy</button></div>
+      <pre id="install-cmd"><span class="prompt">$</span> chmod +x codzy-installer.run
+<span class="prompt">$</span> ./codzy-installer.run --no-warp --no-remove-official</pre>
+    </div>
+    <div class="note-grid">
+      <div class="note"><b>--no-warp</b><span>не ставить Cloudflare WARP (потом можно из бара).</span></div>
+      <div class="note"><b>--no-remove-official</b><span>не трогать официальный <code>opencode-desktop-bin</code>.</span></div>
+    </div>
+  </section>
+
+  <section id="features" class="section">
+    <div class="section-head">
+      <div class="kicker">02 · build</div>
+      <h2>Что внутри</h2>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-ico">▚</div>
+        <h3>TUI / CLI</h3>
+        <p><code>codzy</code> — интерфейс с баром (<code>alt+r</code>), вкладкой промптов (<code>alt+p</code>, <code>/prompts</code>) и ручной ротацией WARP.</p>
+      </article>
+      <article class="card">
+        <div class="card-ico">◫</div>
+        <h3>Desktop GUI</h3>
+        <p><code>codzy-desktop</code> с баром над полем ввода, окном Prompt packs и пунктом меню «Codzy».</p>
+      </article>
+      <article class="card">
+        <div class="card-ico">✳</div>
+        <h3>Prompt packs</h3>
+        <p>17 паков III Desk: <code>system</code>, <code>agents</code>, <code>rule-*</code>. Включённые пишутся в глобальный <code>AGENTS.md</code>.</p>
+      </article>
+      <article class="card">
+        <div class="card-ico">⌁</div>
+        <h3>Глобальные агенты</h3>
+        <p><code>build</code>, <code>plan</code>, <code>general</code>, <code>explore</code>, <code>iii</code>, <code>iii-heavy</code> получают <code>system.md</code> в любом проекте — даже без <code>.opencode/</code>.</p>
+      </article>
+      <article class="card">
+        <div class="card-ico">◈</div>
+        <h3>WARP-бар</h3>
+        <p>Ручной on/off и <b>Rotate now</b>. Авторотация выключена по умолчанию.</p>
+      </article>
+      <article class="card">
+        <div class="card-ico">↻</div>
+        <h3>Обновления</h3>
+        <p>Скрипт тянет изменённые файлы по <code>manifest.tsv</code>; достаточно указать URL в <code>update-url</code>.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="prompts" class="section">
+    <div class="section-head">
+      <div class="kicker">03 · prompts only</div>
+      <h2>Если Codzy уже стоит</h2>
+      <p>Отдельный архив на 38 КБ: паки, <code>prompt-packs.sh</code> и установщик, который пересобирает глобальные <code>AGENTS.md</code> и agent-файлы.</p>
+    </div>
+    <div class="terminal small">
+      <div class="term-bar"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span><span class="term-title">iii-prompts — install</span><button class="copy" data-copy="prompt-cmd" aria-label="Скопировать">copy</button></div>
+      <pre id="prompt-cmd"><span class="prompt">$</span> tar -xzf codzy-iii-prompts.tar.gz
+<span class="prompt">$</span> cd iii-prompts
+<span class="prompt">$</span> bash install-iii.sh</pre>
+    </div>
+  </section>
+
+  <section id="hash" class="section">
+    <div class="section-head">
+      <div class="kicker">04 · verify</div>
+      <h2>SHA-256</h2>
+    </div>
+    <div class="hash-card">
+      <div class="hash-row">
+        <span class="hash-name">codzy-installer.run</span>
+        <code>44390a75c5f55d446858be568439fe2d17cd570e5eca0a014e64d55053d26afe</code>
+        <button class="copy mini" data-copy="h1">copy</button>
+      </div>
+      <div class="hash-row">
+        <span class="hash-name">codzy-iii-prompts.tar.gz</span>
+        <code>7278a548acc4009053ecab2520730f3623ff5ea805f4432e0a366e10e83f27db</code>
+        <button class="copy mini" data-copy="h2">copy</button>
+      </div>
+      <div id="h1" hidden>44390a75c5f55d446858be568439fe2d17cd570e5eca0a014e64d55053d26afe</div>
+      <div id="h2" hidden>7278a548acc4009053ecab2520730f3623ff5ea805f4432e0a366e10e83f27db</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-brand"><span class="brand-mark small">◆</span> CODZY</div>
+  <div class="footer-meta">III · 23:59 · hosted on Render</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
